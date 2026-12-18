@@ -1,0 +1,9 @@
+[build]
+  command = "bash netlify_build.sh"
+  publish = "build/web"
+
+# Single-page app: every path serves index.html (fixes "Page not found" on refresh)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

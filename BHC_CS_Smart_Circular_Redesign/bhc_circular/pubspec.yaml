@@ -1,0 +1,22 @@
+name: bhc_circular
+description: BHC CS Smart Circular
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+dependencies:
+  flutter: {sdk: flutter}
+  firebase_core: ^4.0.0
+  firebase_messaging: ^16.0.0
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.0
+  file_picker: ^10.0.0
+  url_launcher: ^6.3.0
+  http: ^1.2.0
+  supabase_flutter: ^2.8.0
+  shared_preferences: ^2.3.0
+  archive: ^3.6.1
+  google_fonts: ^6.2.1
+  web: ^1.0.0
+flutter:
+  uses-material-design: true
